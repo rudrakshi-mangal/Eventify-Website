@@ -104,6 +104,39 @@ body {
   color: var(--bs-primary);
 }
 
+/* hero */
+.hero-wrap {
+  background-color: var(--bs-light);
+}
+
+.hero-photo {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* category cards */
+.category-tile {
+  background-color: var(--bs-light);
+  border-radius: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.category-tile:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  box-shadow: 0 14px 28px rgba(101, 70, 215, 0.14) !important;
+}
+
+.cat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
 /* footer */
 .footer-dark {
   background-color: var(--bs-dark);
