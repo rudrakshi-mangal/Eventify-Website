@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#dawn)"/>
+  <circle cx="620" cy="135" r="56" fill="#fef08a"/>
+  <path d="M0 320 L800 320 L800 500 L0 500 Z" fill="#334155"/>
+  <polygon points="340,320 460,320 620,500 180,500" fill="#475569"/>
+  <line x1="400" y1="330" x2="400" y2="500" stroke="#f8fafc" stroke-width="6" stroke-dasharray="22 18"/>
+  <!-- Trees -->
+  <circle cx="95" cy="270" r="48" fill="#15803d"/>
+  <circle cx="170" cy="285" r="38" fill="#16a34a"/>
+  <circle cx="705" cy="275" r="46" fill="#15803d"/>
+  <!-- Runners silhouettes -->
+  <circle cx="330" cy="365" r="14" fill="#ff8a45"/>
+  <path d="M330 382 L315 435 M330 382 L352 428 M315 400 L352 396" stroke="#ff8a45" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="435" cy="355" r="15" fill="#6546d7"/>
+  <path d="M435 372 L420 430 M435 372 L458 422 M418 392 L458 388" stroke="#6546d7" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="515" cy="378" r="12" fill="#e11d48"/>
+  <path d="M515 392 L504 438 M515 392 L532 432" stroke="#e11d48" stroke-width="7" stroke-linecap="round"/>
+</svg>

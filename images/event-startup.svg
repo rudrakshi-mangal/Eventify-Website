@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="hall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hall)"/>
+  <rect x="70" y="55" width="660" height="240" rx="16" fill="#0f172a" stroke="#6366f1" stroke-width="3"/>
+  <polyline points="140,235 260,185 370,205 510,130 650,105" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="510" cy="130" r="9" fill="#ff8a45"/>
+  <circle cx="650" cy="105" r="11" fill="#ff8a45"/>
+  <rect x="190" y="340" width="420" height="20" rx="6" fill="#475569"/>
+  <circle cx="290" cy="310" r="24" fill="#cbd5e1"/>
+  <circle cx="400" cy="305" r="24" fill="#e2e8f0"/>
+  <circle cx="510" cy="310" r="24" fill="#cbd5e1"/>
+  <rect x="0" y="405" width="800" height="95" fill="#0f172a"/>
+</svg>

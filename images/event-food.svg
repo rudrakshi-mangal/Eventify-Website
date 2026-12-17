@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#night)"/>
+  <!-- String Lights -->
+  <path d="M0 55 Q200 115 400 60 T800 60" stroke="#a78bfa" stroke-width="3" fill="none"/>
+  <circle cx="130" cy="80" r="10" fill="#fde047"/>
+  <circle cx="270" cy="86" r="10" fill="#fb923c"/>
+  <circle cx="400" cy="60" r="10" fill="#fde047"/>
+  <circle cx="535" cy="48" r="10" fill="#fb923c"/>
+  <circle cx="675" cy="70" r="10" fill="#fde047"/>
+  <!-- Food Stall 1 -->
+  <rect x="85" y="210" width="275" height="190" fill="#fef3c7"/>
+  <polygon points="65,210 380,210 355,155 90,155" fill="#e85d04"/>
+  <rect x="115" y="245" width="215" height="85" fill="#211d35"/>
+  <circle cx="175" cy="295" r="24" fill="#fbbf24"/>
+  <circle cx="265" cy="295" r="24" fill="#ef4444"/>
+  <!-- Food Stall 2 -->
+  <rect x="440" y="210" width="275" height="190" fill="#ede9fe"/>
+  <polygon points="420,210 735,210 710,155 445,155" fill="#6546d7"/>
+  <rect x="470" y="245" width="215" height="85" fill="#211d35"/>
+  <circle cx="535" cy="295" r="24" fill="#34d399"/>
+  <circle cx="620" cy="295" r="24" fill="#fb923c"/>
+  <rect x="0" y="400" width="800" height="100" fill="#17142b"/>
+</svg>

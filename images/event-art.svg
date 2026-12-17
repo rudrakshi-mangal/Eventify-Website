@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f8f4ef"/>
+  <rect x="0" y="385" width="800" height="115" fill="#e5ddd3"/>
+  <!-- Gallery Frames -->
+  <rect x="95" y="100" width="160" height="200" rx="4" fill="#ffffff" stroke="#c08457" stroke-width="10"/>
+  <circle cx="175" cy="185" r="46" fill="#ff8a45"/>
+  <polygon points="120,275 180,195 235,275" fill="#6546d7" opacity="0.85"/>
+
+  <rect x="320" y="85" width="165" height="220" rx="4" fill="#ffffff" stroke="#211d35" stroke-width="10"/>
+  <rect x="342" y="110" width="120" height="170" fill="#0ea5e9" opacity="0.25"/>
+  <circle cx="402" cy="175" r="38" fill="#e11d48"/>
+  <rect x="360" y="210" width="85" height="45" fill="#f59e0b"/>
+
+  <rect x="545" y="100" width="160" height="200" rx="4" fill="#ffffff" stroke="#c08457" stroke-width="10"/>
+  <path d="M565 265 Q625 140 685 265 Z" fill="#10b981"/>
+  <circle cx="625" cy="155" r="24" fill="#6546d7"/>
+  <!-- Spotlights -->
+  <polygon points="175,0 240,100 110,100" fill="#fef08a" opacity="0.28"/>
+  <polygon points="402,0 475,85 330,85" fill="#fef08a" opacity="0.28"/>
+  <polygon points="625,0 690,100 560,100" fill="#fef08a" opacity="0.28"/>
+</svg>
