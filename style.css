@@ -1,0 +1,138 @@
+/* Eventify custom styles - Rudrakshi Mangal */
+
+:root {
+  --bs-primary: #6546D7;         /* Electric Purple */
+  --bs-primary-rgb: 101, 70, 215;
+  --bs-secondary: #FF8A45;       /* Vibrant Orange */
+  --bs-secondary-rgb: 255, 138, 69;
+  --bs-light: #F6F4FC;           /* Light Lavender-Gray */
+  --bs-light-rgb: 246, 244, 252;
+  --bs-dark: #211D35;            /* Dark Navy */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--bs-dark);
+}
+
+/* bootstrap color utility overrides */
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+.bg-secondary {
+  background-color: var(--bs-secondary) !important;
+}
+
+.bg-light {
+  background-color: var(--bs-light) !important;
+}
+
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.text-secondary {
+  color: var(--bs-secondary) !important;
+}
+
+/* button hover lift */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: #5437c4;
+  border-color: #5437c4;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(101, 70, 215, 0.28);
+}
+
+.btn-secondary {
+  background-color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+  color: var(--bs-dark);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background-color: #f0762d;
+  border-color: #f0762d;
+  color: var(--bs-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 138, 69, 0.32);
+}
+
+.btn-outline-primary {
+  color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus-visible {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(101, 70, 215, 0.24);
+}
+
+/* navbar */
+.brand-badge {
+  width: 34px;
+  height: 34px;
+  font-size: 1rem;
+}
+
+.navbar-nav .nav-link {
+  color: var(--bs-dark);
+  font-weight: 600;
+  margin: 0 6px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--bs-primary);
+}
+
+/* footer */
+.footer-dark {
+  background-color: var(--bs-dark);
+}
+
+.footer-nav a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--bs-secondary);
+}
+
+.social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: var(--bs-secondary);
+  color: var(--bs-dark);
+}
