@@ -397,6 +397,96 @@
     </div>
   </section>
 
+  <!-- Section 6: Why Choose Eventify? -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container py-lg-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Why Choose Eventify?</h2>
+        <p class="text-muted mb-0">Built to make discovering and booking events effortless.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-tile h-100 border-0 shadow-sm text-center p-4">
+            <div class="why-badge mx-auto mb-3">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <h3 class="h6 fw-bold mb-2">Easy Online Registration</h3>
+            <p class="text-muted small mb-0">Pick your pass and confirm your seat in just a few clicks.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-tile h-100 border-0 shadow-sm text-center p-4">
+            <div class="why-badge mx-auto mb-3">
+              <i class="bi bi-patch-check-fill"></i>
+            </div>
+            <h3 class="h6 fw-bold mb-2">Verified Event Organizers</h3>
+            <p class="text-muted small mb-0">Every host and venue listing is reviewed before going live.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-tile h-100 border-0 shadow-sm text-center p-4">
+            <div class="why-badge mx-auto mb-3">
+              <i class="bi bi-grid-fill"></i>
+            </div>
+            <h3 class="h6 fw-bold mb-2">Multiple Event Categories</h3>
+            <p class="text-muted small mb-0">From tech meetups to weekend food fests, everything is in one place.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card why-tile h-100 border-0 shadow-sm text-center p-4">
+            <div class="why-badge mx-auto mb-3">
+              <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <h3 class="h6 fw-bold mb-2">Secure Ticket Booking</h3>
+            <p class="text-muted small mb-0">Encrypted checkout with instant confirmation sent to your inbox.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Become an Event Organizer -->
+  <section id="organizer" class="py-5 bg-white">
+    <div class="container">
+      <div class="organizer-cta rounded-4 p-4 p-lg-5 text-white">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-2">Have an Event to Organize?</h2>
+            <p class="mb-0 text-white-50 fs-5">
+              Bring your ideas to life. Create, promote, and manage your events with Eventify.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <button type="button" class="btn btn-secondary btn-lg fw-semibold px-4" data-bs-toggle="modal" data-bs-target="#organizerModal">
+              Start Organizing
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8A: Newsletter -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-2">Never Miss an Event!</h2>
+          <p class="text-muted mb-4">Get weekly updates on upcoming concerts, workshops, and early-bird passes.</p>
+          <form id="newsletterForm" class="input-group input-group-lg shadow-sm">
+            <input type="email" id="newsletterEmail" class="form-control" placeholder="Enter your email address" aria-label="Email address" required>
+            <button class="btn btn-primary px-4" type="submit">Subscribe</button>
+          </form>
+          <p id="newsletterNote" class="small text-success fw-semibold mt-2 mb-0 d-none"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Section 8B: Footer -->
   <footer id="contact" class="footer-dark text-white pt-5 pb-4">
     <div class="container">
@@ -453,6 +543,147 @@
     </div>
   </footer>
 
-  <!-- Bootstrap JS Bundle -->  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="loginModalLabel">Welcome Back</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form>
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label small fw-semibold">Email Address</label>
+              <input type="email" id="loginEmail" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label small fw-semibold">Password</label>
+              <input type="password" id="loginPassword" class="form-control" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Create Account Modal -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="signupModalLabel">Create an Eventify Account</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form>
+            <div class="mb-3">
+              <label for="signupName" class="form-label small fw-semibold">Full Name</label>
+              <input type="text" id="signupName" class="form-control" placeholder="Rudrakshi Mangal" required>
+            </div>
+            <div class="mb-3">
+              <label for="signupEmail" class="form-label small fw-semibold">Email Address</label>
+              <input type="email" id="signupEmail" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="signupPassword" class="form-label small fw-semibold">Password</label>
+              <input type="password" id="signupPassword" class="form-control" placeholder="Create a password" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Create Account</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event Registration Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="registerModalLabel">Book Event Pass</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="bg-light rounded-3 p-3 mb-3">
+            <div class="fw-bold" id="selectedEventName">Event Name</div>
+            <div class="small text-primary fw-semibold" id="selectedEventPrice">Ticket: &#8377;0</div>
+          </div>
+          <form id="bookingForm">
+            <div class="mb-3">
+              <label for="attendeeName" class="form-label small fw-semibold">Attendee Name</label>
+              <input type="text" id="attendeeName" class="form-control" placeholder="Your full name" required>
+            </div>
+            <div class="mb-3">
+              <label for="attendeeEmail" class="form-label small fw-semibold">Email for E-Ticket</label>
+              <input type="email" id="attendeeEmail" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="ticketQty" class="form-label small fw-semibold">Number of Passes</label>
+              <select id="ticketQty" class="form-select">
+                <option value="1">1 Pass</option>
+                <option value="2">2 Passes</option>
+                <option value="3">3 Passes</option>
+                <option value="4">4 Passes</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Confirm Registration</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organizer Modal -->
+  <div class="modal fade" id="organizerModal" tabindex="-1" aria-labelledby="organizerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="organizerModalLabel">Submit Your Event</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form>
+            <div class="mb-3">
+              <label for="orgEventTitle" class="form-label small fw-semibold">Event Title</label>
+              <input type="text" id="orgEventTitle" class="form-control" placeholder="e.g. Weekend Design Meetup" required>
+            </div>
+            <div class="mb-3">
+              <label for="orgCity" class="form-label small fw-semibold">City &amp; Venue</label>
+              <input type="text" id="orgCity" class="form-control" placeholder="e.g. Chandigarh" required>
+            </div>
+            <div class="mb-3">
+              <label for="orgEmail" class="form-label small fw-semibold">Organizer Email</label>
+              <input type="email" id="orgEmail" class="form-control" placeholder="host@example.com" required>
+            </div>
+            <button type="submit" class="btn btn-secondary fw-semibold w-100">Submit Proposal</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Populate selected event details in the booking modal
+    document.querySelectorAll('.js-register-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.getElementById('selectedEventName').textContent = btn.dataset.event || 'Selected Event';
+        document.getElementById('selectedEventPrice').textContent = 'Ticket Price: ' + (btn.dataset.price || '');
+      });
+    });
+
+    // Show quick inline confirmation for newsletter signups
+    document.getElementById('newsletterForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var emailInput = document.getElementById('newsletterEmail');
+      var note = document.getElementById('newsletterNote');
+      note.textContent = 'Subscribed ' + emailInput.value + ' for weekly event updates.';
+      note.classList.remove('d-none');
+      emailInput.value = '';
+    });
+  </script>
 </body>
 </html>

@@ -173,6 +173,33 @@ body {
   object-fit: cover;
 }
 
+/* why choose eventify */
+.why-tile {
+  border-radius: 16px;
+  transition: transform 0.25s ease;
+}
+
+.why-tile:hover {
+  transform: translateY(-5px);
+}
+
+.why-badge {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: rgba(101, 70, 215, 0.12);
+  color: var(--bs-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+}
+
+/* organizer cta */
+.organizer-cta {
+  background: linear-gradient(130deg, var(--bs-dark) 0%, var(--bs-primary) 100%);
+}
+
 /* footer */
 .footer-dark {
   background-color: var(--bs-dark);
